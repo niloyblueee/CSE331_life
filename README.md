@@ -1,0 +1,2 @@
+# CSE331_life
+AUTOmata or AUTODEATH
